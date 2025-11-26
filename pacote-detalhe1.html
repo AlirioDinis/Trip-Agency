@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência de Viagens - Pacote Paris</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="Imagens_TLP/fav-icon.webp">
+    <link rel="stylesheet" href="styleParisDet.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Agência de Viagens</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="pacotes.html">Pacotes</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html">Contatos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Hero -->
+    <section class="package-hero" style="background-image: url('Imagens_TLP/Paris1.jpg');">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>Paris</h1>
+                <p class="price">A partir de 1.800.000Kz</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detalhes do Pacote -->
+    <section class="package-details">
+        <div class="container">
+            <div class="details-grid">
+                <div class="main-details">
+                    <h2>Visão Geral do Pacote</h2>
+                    <p>Descubra a capital do amor com nosso pacote exclusivo. Da majestosa Torre Eiffel aos encantadores cafés de Montmartre, esta viagem irá levá-lo aos corações da cultura, história e gastronomia francesa.</p>
+                    
+                    <h3>Destaques</h3>
+                    <ul class="highlights">
+                        <li><i class="fas fa-check"></i> Acesso prioritário à Torre Eiffel e Museu do Louvre</li>
+                        <li><i class="fas fa-check"></i> Cruzeiro noturno pelo Rio Sena com jantar</li>
+                        <li><i class="fas fa-check"></i> Tour pelos vinhedos de Champagne</li>
+                        <li><i class="fas fa-check"></i> Visita ao Palácio de Versailles</li>
+                        <li><i class="fas fa-check"></i> Passeio gastronômico em Montmartre</li>
+                    </ul>
+                    
+                    <h3>O Que Está Incluído</h3>
+                    <div class="included-excluded">
+                        <div class="included">
+                            <h4><i class="fas fa-check-circle"></i> Incluído</h4>
+                            <ul>
+                                <li>Voos internacionais em classe econômica</li>
+                                <li>Hospedagem em hotel boutique 4* no Quartier Latin</li>
+                                <li>Café da manhã buffet diário</li>
+                                <li>Passeios com guias locais em português</li>
+                                <li>Transporte entre atrações</li>
+                            </ul>
+                        </div>
+                        <div class="excluded">
+                            <h4><i class="fas fa-times-circle"></i> Não Incluído</h4>
+                            <ul>
+                                <li>Taxas de visto Schengen</li>
+                                <li>Gorjetas para guias e motoristas</li>
+                                <li>Seguro viagem (obrigatório)</li>
+                                <li>Refeições não mencionadas</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <h3>Roteiro</h3>
+                    <div class="itinerary">
+                        <div class="day">
+                            <h4>Dia 1: Chegada em Paris</h4>
+                            <p>Transfer do aeroporto Charles de Gaulle. Check-in no hotel e tarde livre para explorar o bairro.</p>
+                        </div>
+                        <div class="day">
+                            <h4>Dia 2: Torre Eiffel e Cruzeiro no Sena</h4>
+                            <p>Manhã na Torre Eiffel. Tarde no Museu d'Orsay. Jantar romântico no cruzeiro noturno.</p>
+                        </div>
+                        <div class="day">
+                            <h4>Dia 3: Louvre e Champs-Élysées</h4>
+                            <p>Visita guiada ao Louvre. Passeio pela Avenue des Champs-Élysées até o Arco do Triunfo.</p>
+                        </div>
+                        <div class="day">
+                            <h4>Dia 4: Excursão a Versailles</h4>
+                            <p>Dia completo no Palácio de Versailles com almoço no restaurante La Flotille.</p>
+                        </div>
+                        <div class="day">
+                            <h4>Dia 5: Montmartre e Partida</h4>
+                            <p>Manhã em Montmartre com degustação de vinhos. Transfer para o aeroporto à tarde.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FORMULÁRIO IDÊNTICO AO DO RIO -->
+                <div class="booking-form">
+                    <h2>Reserve Este Pacote</h2>
+                    <form>
+                        <div class="form-group">
+                            <label for="package-name">Pacote</label>
+                            <input type="text" id="package-name" value="Paris" readonly>
+                        </div>
+                        <div class="form-group">
+                            <label for="name">Nome Completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefone</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="travel-date">Data Preferida de Viagem</label>
+                            <input type="date" id="travel-date" name="travel-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="travelers">Número de Viajantes</label>
+                            <select id="travelers" name="travelers" required>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5+">5+</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="notes">Pedidos Especiais (ex: quarto com vista para Torre Eiffel)</label>
+                            <textarea id="notes" name="notes" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn">Solicitar Reserva</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção do Mapa -->
+    <section class="package-map">
+        <div class="container">
+            <h2>Mapa de Paris</h2>
+            <div class="map-responsive">
+                <img src="Imagens_TLP/mapa-turistico-paris.pjpeg" alt="Mapa turístico de Paris">
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria de Fotos -->
+    <section class="package-gallery">
+        <div class="container">
+            <h2>Galeria de Paris</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background-image: url('Imagens_TLP/Paris1.jpg');"></div>
+                <div class="gallery-item" style="background-image: url('Imagens_TLP/Paris.jpeg');"></div>
+                <div class="gallery-item" style="background-image: url('Imagens_TLP/Paris3.jpg');"></div>
+                <div class="gallery-item" style="background-image: url('Imagens_TLP/Paris4.jpg');"></div>
+            </div>
+        </div>
+    </section>
+
+  </body>
+</html>

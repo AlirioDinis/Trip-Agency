@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência de Viagens - Contato</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="Imagens_TLP/fav-icon.webp">
+    <link rel="stylesheet" href="styleCont.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container">
+       
+            <nav class="nav">
+                <div class="logo">
+                    <h1>Agência de Viagens</h1>
+                </div>
+                <ul>
+                    <li><a href="index.html">Inicío</a></li>
+                    <li><a href="pacotes.html">Pacotes</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html" class="active">Contatos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Hero -->
+    <section class="hero hero-contact">
+        <div class="hero-content">
+            <h1>Fale Conosco</h1>
+            <p>Estamos aqui para ajudar você a planejar sua viagem perfeita</p>
+        </div>
+    </section>
+
+    <!-- Seção de Contato -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Formulário de Contato -->
+                <div class="contact-form-container">
+                    <h2 class="section-title">Envie sua mensagem</h2>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nome Completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Assunto</label>
+                            <input type="text" id="subject" name="subject">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensagem</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">
+                            <i class="fas fa-paper-plane"></i> Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Informações de Contato -->
+                <div class="contact-info-container">
+                    <h2 class="section-title">Informações de Contato</h2>
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt icon"></i>
+                            <div class="info-content">
+                                <h3>Endereço</h3>
+                                <p>Instituto Medio Politécnico<br>Kilamba Kiaxi, Luanda, Angola</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-phone icon"></i>
+                            <div class="info-content">
+                                <h3>Telefone</h3>
+                                <p>+244 926 224 389</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-envelope icon"></i>
+                            <div class="info-content">
+                                <h3>E-mail</h3>
+                                <p>contacto@agenciadeviagens.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-clock icon"></i>
+                            <div class="info-content">
+                                <h3>Horário</h3>
+                                <p>Seg-Sex: 9h às 18h<br>Sáb: 9h às 13h</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lista de Equipe (agora abaixo e centralizada) -->
+            <div class="team-section-full">
+                <h2 class="section-title text-center">Nossa Equipe</h2>
+                <ul class="team-list">
+                    <li><span class="member-id">Nº1</span> Alírio Dinis</li>
+                    <li><span class="member-id">Nº2</span> Elaine Drika</li>
+                    <li><span class="member-id">Nº3</span> Marcelo Dinis</li>
+                    <li><span class="member-id">Nº4</span> Francisco de Carvalho</li>
+                    <li><span class="member-id">Nº5</span> Euclides Gomes</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Mapa -->
+    <section class="map-section">
+        <div class="container">
+            <h2 class="section-title text-center">Nossa Localização</h2>
+            <div class="map-container">
+                <img src="Imagens_TLP/Ipikk.jpg" alt="Localização da Agência de Viagens" class="map-image">
+            </div>
+        </div>
+    </section>
+    <!-- Rodapé -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-column logo-column">
+                <div class="footer-logo">
+                    <i class="fas fa-plane"></i>
+                </div>
+             
+            </div>
+            
+            <div class="footer-column">
+                <h4>Sobre Nós</h4>
+                <ul>
+                    <li><a href="#">Nossa História</a></li>
+                    <li><a href="#">Equipe</a></li>
+                    <li><a href="#">Carreiras</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Serviços</h4>
+                <ul>
+                    <li><a href="#">Pacotes</a></li>
+                    <li><a href="#">Roteiros Personalizados</a></li>
+                    <li><a href="#">Consultoria</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Recursos</h4>
+                <ul>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Ajuda</a></li>
+                </ul>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-links">
+                    <a href="contato.html">Contato</a>
+                    <a href="#">Política de Privacidade</a>
+                    <a href="#">Termos de Serviço</a>
+                </div>
+                <div class="copyright">
+                    © 2025 Agência de Viagens. Todos os direitos reservados.
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

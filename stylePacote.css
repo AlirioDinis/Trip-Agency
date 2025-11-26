@@ -1,0 +1,245 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #FFFFFF;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 1140px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    color: #1E2A38;
+    margin-bottom: 15px;
+}
+
+/* Header Styles */
+header {
+    background-color: #FFFFFF;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1E2A38;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #1E2A38;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #3366FF;
+}
+
+nav ul li a.active {
+    color: #3366FF;
+    border-bottom: 2px solid #3366FF;
+    padding-bottom: 5px;
+}
+
+/* Filters Section */
+.filters {
+    padding: 60px 0 30px;
+    text-align: center;
+}
+
+.filters h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #1E2A38;
+}
+
+.filter-group {
+    background-color: #F7F7F7;
+    padding: 30px;
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.filter {
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+}
+
+.filter label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    text-align: left;
+}
+
+.filter select {
+    padding: 12px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    font-family: 'Open Sans', sans-serif;
+    width: 100%;
+}
+
+.btn {
+    background-color: #3366FF;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+.btn:hover {
+    background-color: #2952CC;
+    transform: translateY(-2px);
+}
+
+/* Packages Section */
+.all-packages {
+    padding: 50px 0;
+    background-color: #FFFFFF;
+}
+
+.packages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.package-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.package-card:hover {
+    transform: translateY(-10px);
+}
+
+.package-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.package-card h3 {
+    font-size: 20px;
+    font-weight: 600;
+    padding: 15px 20px 5px;
+    color: #1E2A38;
+}
+
+.package-card p {
+    font-size: 14px;
+    color: #555;
+    padding: 0 20px;
+    margin-bottom: 10px;
+}
+
+.package-card .price {
+    color: #3366FF;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 0 20px;
+    margin-bottom: 15px;
+}
+
+.btn-secondary {
+    background-color: #3366FF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    margin: 0 20px 20px;
+    display: inline-block;
+    transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: #2952CC;
+    transform: translateY(-2px);
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+    .packages-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .filter-group {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .filter {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .packages-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    nav ul {
+        display: none;
+    }
+    
+    /* You would add hamburger menu styles here */
+}
+
+@media (max-width: 576px) {
+    .filters h2 {
+        font-size: 28px;
+    }
+    
+    .filter select {
+        padding: 10px;
+    }
+}

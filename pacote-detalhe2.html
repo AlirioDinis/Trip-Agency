@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência de Viagens - Pacote Bali</title>
+    <link rel="stylesheet" href="I:/AgenciaViagem/styleBaliDet.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="Imagens_TLP/fav-icon.webp">
+    <link rel="stylesheet" href="styleBaliDet.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Agência de Viagens</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="pacotes.html">Pacotes</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html">Contatos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Seção Hero -->
+    <section class="package-hero" style="background-image: url('Imagens_TLP/Bali2.jpg');">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>Bali</h1>
+                <p class="price">A partir de 1.200.000Kz</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detalhes do Pacote -->
+    <section class="package-details">
+        <div class="container">
+            <div class="details-grid">
+                <div class="main-details">
+                    <h2>Visão Geral do Pacote</h2>
+                    <p>Descubra o paraíso tropical de Bali com nosso pacote exclusivo. Das exuberantes paisagens de arrozais em Ubud às praias de areia branca de Seminyak, esta viagem oferece o equilíbrio perfeito entre aventura e relaxamento.</p>
+                    
+                    <h3>Destaques</h3>
+                    <ul class="highlights">
+                        <li><i class="fas fa-check"></i> Passeio pelos arrozais de Tegallalang</li>
+                        <li><i class="fas fa-check"></i> Visita ao Templo de Uluwatu no pôr do sol</li>
+                        <li><i class="fas fa-check"></i> Aula de culinária balinesa tradicional</li>
+                        <li><i class="fas fa-check"></i> Snorkeling nas ilhas Gili</li>
+                        <li><i class="fas fa-check"></i> Relaxamento em spa com vista para a selva</li>
+                    </ul>
+                    
+                    <h3>O Que Está Incluído</h3>
+                    <div class="included-excluded">
+                        <div class="included">
+                            <h4><i class="fas fa-check-circle"></i> Incluído</h4>
+                            <ul>
+                                <li>Voos internacionais em classe econômica</li>
+                                <li>Hospedagem em resort 4* com piscina privativa</li>
+                                <li>Café da manhã diário</li>
+                                <li>Traslados aeroporto-hotel-aeroporto</li>
+                                <li>Passeios com guias locais em português</li>
+                            </ul>
+                        </div>
+                        <div class="excluded">
+                            <h4><i class="fas fa-times-circle"></i> Não Incluído</h4>
+                            <ul>
+                                <li>Taxa de visto para Indonésia</li>
+                                <li>Gorjetas para guias e motoristas</li>
+                                <li>Seguro viagem (obrigatório)</li>
+                                <li>Refeições não mencionadas</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <h3>Roteiro</h3>
+                    <div class="itinerary">
+                        <div class="day">
+                            <h4>Dia 1: Chegada em Bali</h4>
+                            <p>Transfer do aeroporto de Denpasar. Check-in no resort e tempo livre para relaxar.</p>
+                        </div>
+                        <div class="day">
+                            <h4>Dia 2: Ubud e Arrozais</h4>
+                            <p>Manhã explorando os arrozais de Tegallalang. Tarde livre em Ubud com visita ao Monkey Forest.</p>
+                        </div>
+                        <div class="day">
+                            <h4>Dia 3: Templos e Cultura</h4>
+                            <p>Visita ao Templo de Besakih e Templo de Tirta Empul. Aula de culinária balinesa à noite.</p>
+                        </div>
+                        <div class="day">
+                            <h4>Dia 4: Aventura nas Ilhas Gili</h4>
+                            <p>Passeio de barco até as Ilhas Gili para snorkeling com tartarugas marinhas.</p>
+                        </div>
+                        <div class="day">
+                            <h4>Dia 5: Relaxamento e Partida</h4>
+                            <p>Manhã de spa e massagem balinesa. Transfer para o aeroporto à tarde.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="booking-form">
+                    <h2>Reserve Este Pacote</h2>
+                    <form>
+                        <div class="form-group">
+                            <label for="package-name">Pacote</label>
+                            <input type="text" id="package-name" value="Bali" readonly>
+                        </div>
+                        <div class="form-group">
+                            <label for="name">Nome Completo</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefone</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="travel-date">Data Preferida de Viagem</label>
+                            <input type="date" id="travel-date" name="travel-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="travelers">Número de Viajantes</label>
+                            <select id="travelers" name="travelers" required>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5+">5+</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="notes">Pedidos Especiais (ex: villa com piscina privativa)</label>
+                            <textarea id="notes" name="notes" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn">Solicitar Reserva</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção do Mapa -->
+    <section class="package-map">
+        <div class="container">
+            <h2>Mapa de Bali</h2>
+            <div class="map-responsive">
+                <img src="Imagens_TLP/bali_map.jpg" alt="Mapa turístico de Bali">
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria de Fotos -->
+    <section class="package-gallery">
+        <div class="container">
+            <h2>Galeria de Bali</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background-image: url('Imagens_TLP/Bali.jpeg');"></div>
+                <div class="gallery-item" style="background-image: url('Imagens_TLP/Bali2.jpg');"></div>
+                <div class="gallery-item" style="background-image: url('Imagens_TLP/Bali3.jpg');"></div>
+                <div class="gallery-item" style="background-image: url('Imagens_TLP/Bali4.jpeg');"></div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
